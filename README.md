@@ -1,5 +1,7 @@
 # Can 'Em All - «Пульт цеха» (мод-меню на русском + .CT + сохранение)
 
+**[Живое видео-демо и скриншоты](https://neoru-droid.github.io/games/can-em-all/)** · **[Фиксы патчей в Telegram](https://t.me/neoru_droid)** · **[Все архивы на Boosty](https://boosty.to/cd_tixo/posts/2f0a9c54-63be-4659-a436-6e60c140fcfc)**
+
 Набор для одиночной игры **Can 'Em All** (проверено на сборке `2026-10-31`):
 
 ![Can 'Em All - Пульт цеха](docs/screenshots/cover_wide.png)
