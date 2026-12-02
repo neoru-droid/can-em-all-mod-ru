@@ -1,3 +1,37 @@
+<!-- NEORU_EN_START -->
+[Русский ↓](#ru) · [English Showcase](https://neoru-droid.github.io/en/games/can-em-all/) · [Boosty (EN/RU)](https://boosty.to/cd_tixo/posts/2f0a9c54-63be-4659-a436-6e60c140fcfc)
+
+# Can 'Em All - Mod Menu & Cheat Engine Table (.CT)
+
+Workshop Console mod menu (auto-feed grinders, x999 slot jackpot, shiny x3 cans, all 10 weapons, 3 presets), 5-entry .CT table, and starter save.
+
+Interface: RU (EN update planned)
+
+## Features
+
+- Workshop Console: auto-collect critters into active grinders, 100% shiny and x3 cans (x4 output, x2 cash), shift pause, one-hit kill, infinite ammo and stamina, 1.0x-2.5x speed
+- +$10,000 / +$100,000 live HUD cash, x999 slot jackpot (100% win), unlock all 10 weapons, +50 rebirth points, 3 presets, saved settings, and gamepad / Steam Deck (L3 + R3)
+- CanEmAll_RU_v1.0.CT table (5 core entries) and starter save ($250,000, 50 rebirth points, 3 grinders, conveyor, robot, turret, and 7 guns)
+
+## Install
+
+1. Download the latest archive from Releases or Boosty and extract the full folder.
+2. On Windows run the setup `.exe`; on Steam Deck / Linux run `install-steamdeck.sh`. Uninstall restores original files in 1 click.
+
+VirusTotal: [3/67](https://www.virustotal.com/gui/file/1102d39711bf5717d1010ae712783d6b6cb34e884a67b16ef16f6df0fe30fbda) (`CanEmAll-Trainer-RU-v1.0.zip`)
+
+## Links
+
+- [English Showcase (demo & screenshots)](https://neoru-droid.github.io/en/games/can-em-all/)
+- [Boosty (downloads & early access)](https://boosty.to/cd_tixo/posts/2f0a9c54-63be-4659-a436-6e60c140fcfc)
+- [Telegram @neoru_droid (Steam patch fixes)](https://t.me/neoru_droid)
+- [All games catalog](https://neoru-droid.github.io/en/)
+<!-- NEORU_EN_END -->
+
+---
+
+<a id="ru"></a>
+
 # Can 'Em All - «Пульт цеха» (мод-меню на русском + .CT + сохранение)
 
 **[Живое видео-демо и скриншоты](https://neoru-droid.github.io/games/can-em-all/)** · **[Фиксы патчей в Telegram](https://t.me/neoru_droid)** · **[Все архивы на Boosty](https://boosty.to/cd_tixo/posts/2f0a9c54-63be-4659-a436-6e60c140fcfc)**
