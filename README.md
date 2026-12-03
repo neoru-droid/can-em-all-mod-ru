@@ -16,14 +16,14 @@ Interface: RU (EN update planned)
 ## Install
 
 1. Download the latest archive from Releases or Boosty and extract the full folder.
-2. On Windows run the setup `.exe`; on Steam Deck / Linux run `install-steamdeck.sh`. Uninstall restores original files in 1 click.
+2. On Windows extract and use `winhttp.dll` (0 `.exe`); on Steam Deck / Linux run `install-steamdeck.sh`. Uninstall restores original files in 1 click.
 
-VirusTotal: [3/67](https://www.virustotal.com/gui/file/1102d39711bf5717d1010ae712783d6b6cb34e884a67b16ef16f6df0fe30fbda) (`CanEmAll-Trainer-RU-v1.0.zip`)
+VirusTotal: [0/66](https://www.virustotal.com/gui/file/5529f5a23d3295cdcd1c7e402657db310cdc799d684a9d0d778ff9064c388ed1) (`CanEmAll-ModMenu-RU-v1.1.zip`)
 
 ## Links
 
 - [English Showcase (demo & screenshots)](https://neoru-droid.github.io/en/games/can-em-all/)
-- [Boosty (downloads & early access)](https://boosty.to/cd_tixo/posts/2f0a9c54-63be-4659-a436-6e60c140fcfc)
+- [Boosty (voluntary support & mirror)](https://boosty.to/cd_tixo/posts/2f0a9c54-63be-4659-a436-6e60c140fcfc)
 - [Telegram @neoru_droid (Steam patch fixes)](https://t.me/neoru_droid)
 - [All games catalog](https://neoru-droid.github.io/en/)
 <!-- NEORU_EN_END -->
@@ -63,7 +63,7 @@ VirusTotal: [3/67](https://www.virustotal.com/gui/file/1102d39711bf5717d1010ae71
 
 ## Установка
 
-- **Windows:** закройте игру, распакуйте `CanEmAll-Trainer-RU-v1.0.zip` и запустите `CanEmAll-Trainer-Setup.exe`. Для удаления запустите установщик снова и нажмите «Удалить мод-меню».
+- **Windows:** закройте игру, распакуйте `CanEmAll-Trainer-RU-v1.0.zip` и запустите `winhttp.dll (0 .exe)`. Для удаления запустите установщик снова и нажмите «Удалить мод-меню».
 - **Steam Deck / Linux (Proton):** распакуйте архив и выполните `sh install-steamdeck.sh`.
 - **Сохранение:** скопируйте `save.sav` в `%USERPROFILE%\AppData\LocalLow\LuisDev\Can 'Em All\` и нажмите `Continue` в главном меню.
 
