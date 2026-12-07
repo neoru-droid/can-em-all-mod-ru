@@ -1,9 +1,13 @@
 <!-- NEORU_EN_START -->
-[Русский ↓](#user-content-ru) · [English Showcase](https://neoru-droid.github.io/en/games/can-em-all/) · [Boosty (EN/RU)](https://boosty.to/cd_tixo/posts/2f0a9c54-63be-4659-a436-6e60c140fcfc)
+[Русский ↓](#user-content-ru) · [Game Showcase](https://neoru-droid.github.io/games/can-em-all/)
 
 # Can 'Em All - Mod Menu & Cheat Engine Table (.CT)
 
 Workshop Console mod menu (auto-feed grinders, x999 slot jackpot, shiny x3 cans, all 10 weapons, 3 presets), 5-entry .CT table, and starter save.
+
+**[Video demo, screenshots & download on the Showcase](https://neoru-droid.github.io/games/can-em-all/)**
+
+Mirror: [GitHub Releases](https://github.com/neoru-droid/can-em-all-mod-ru/releases/latest) · Optional support & patch alerts: [Boosty](https://boosty.to/cd_tixo/posts/2f0a9c54-63be-4659-a436-6e60c140fcfc)
 
 Interface: RU (EN update planned)
 
@@ -15,16 +19,15 @@ Interface: RU (EN update planned)
 
 ## Install
 
-1. Download the latest archive from Releases or Boosty and extract the full folder.
-2. On Windows extract and use `winhttp.dll` (0 `.exe`); on Steam Deck / Linux run `install-steamdeck.sh`. Uninstall restores original files in 1 click.
+1. Download the latest archive from the Showcase page (or the GitHub Releases mirror) and extract the full folder.
+2. On Windows extract and use `winhttp.dll`; on Steam Deck / Linux run `install-steamdeck.sh`. Uninstall restores original files in 1 click.
 
 VirusTotal: [0/66](https://www.virustotal.com/gui/file/5529f5a23d3295cdcd1c7e402657db310cdc799d684a9d0d778ff9064c388ed1) (`CanEmAll-ModMenu-RU-v1.1.zip`)
 
 ## Links
 
-- [English Showcase (demo & screenshots)](https://neoru-droid.github.io/en/games/can-em-all/)
+- [Showcase (demo & screenshots)](https://neoru-droid.github.io/games/can-em-all/)
 - [Boosty (voluntary support & mirror)](https://boosty.to/cd_tixo/posts/2f0a9c54-63be-4659-a436-6e60c140fcfc)
-- [Telegram @neoru_droid (Steam patch fixes)](https://t.me/neoru_droid)
 - [All games catalog](https://neoru-droid.github.io/en/)
 <!-- NEORU_EN_END -->
 
@@ -34,16 +37,19 @@ VirusTotal: [0/66](https://www.virustotal.com/gui/file/5529f5a23d3295cdcd1c7e402
 
 # Can 'Em All - «Пульт цеха» (мод-меню на русском + .CT + сохранение)
 
-**[Живое видео-демо и скриншоты](https://neoru-droid.github.io/games/can-em-all/)** · **[Фиксы патчей в Telegram](https://t.me/neoru_droid)** · **[Все архивы на Boosty](https://boosty.to/cd_tixo/posts/2f0a9c54-63be-4659-a436-6e60c140fcfc)**
-
 Набор для одиночной игры **Can 'Em All** (проверено на сборке `2026-10-31`):
+
+**[Видео-демо, скриншоты и файлы на витрине](https://neoru-droid.github.io/games/can-em-all/)**
+
+Зеркало: [GitHub Releases](https://github.com/neoru-droid/can-em-all-mod-ru/releases/latest) · Обновления и поддержка: [Boosty](https://boosty.to/cd_tixo/posts/2f0a9c54-63be-4659-a436-6e60c140fcfc) · [Telegram @neoru_droid](https://t.me/neoru_droid)
 
 ![Can 'Em All - Пульт цеха](docs/screenshots/cover_wide.png)
 
 ## Скачать
 
-- **Таблица Cheat Engine (`CanEmAll-CheatTable-RU-v1.0.zip`) и стартовое сохранение (`CanEmAll-Save-RU-v1.0.zip`)** - открыты сразу в [GitHub Releases v1.0.0](https://github.com/neoru-droid/can-em-all-mod-ru/releases/tag/v1.0.0).
-- **Полное внутриигровое мод-меню «Пульт цеха» (`CanEmAll-Trainer-RU-v1.0.zip`, Windows + Steam Deck / Linux)** - открыто в [GitHub Releases](https://github.com/neoru-droid/can-em-all-mod-ru/releases) и на [Boosty](https://boosty.to/cd_tixo/posts/2f0a9c54-63be-4659-a436-6e60c140fcfc).
+- **[Видео-демо, инструкция и файлы на витрине](https://neoru-droid.github.io/games/can-em-all/)**
+- Зеркало архивов: [GitHub Releases](https://github.com/neoru-droid/can-em-all-mod-ru/releases/latest)
+- Обновления и поддержка: [Boosty](https://boosty.to/cd_tixo/posts/2f0a9c54-63be-4659-a436-6e60c140fcfc) · [Telegram @neoru_droid](https://t.me/neoru_droid)
 
 ## Что внутри
 
@@ -63,7 +69,7 @@ VirusTotal: [0/66](https://www.virustotal.com/gui/file/5529f5a23d3295cdcd1c7e402
 
 ## Установка
 
-- **Windows:** закройте игру, распакуйте `CanEmAll-Trainer-RU-v1.0.zip` и запустите `winhttp.dll (0 .exe)`. Для удаления запустите установщик снова и нажмите «Удалить мод-меню».
+- **Windows:** закройте игру, распакуйте `CanEmAll-Trainer-RU-v1.0.zip` и запустите `winhttp.dll`. Для удаления запустите установщик снова и нажмите «Удалить мод-меню».
 - **Steam Deck / Linux (Proton):** распакуйте архив и выполните `sh install-steamdeck.sh`.
 - **Сохранение:** скопируйте `save.sav` в `%USERPROFILE%\AppData\LocalLow\LuisDev\Can 'Em All\` и нажмите `Continue` в главном меню.
 
