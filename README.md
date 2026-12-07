@@ -1,5 +1,5 @@
 <!-- NEORU_EN_START -->
-[Русский ↓](#ru) · [English Showcase](https://neoru-droid.github.io/en/games/can-em-all/) · [Boosty (EN/RU)](https://boosty.to/cd_tixo/posts/2f0a9c54-63be-4659-a436-6e60c140fcfc)
+[Русский ↓](#user-content-ru) · [English Showcase](https://neoru-droid.github.io/en/games/can-em-all/) · [Boosty (EN/RU)](https://boosty.to/cd_tixo/posts/2f0a9c54-63be-4659-a436-6e60c140fcfc)
 
 # Can 'Em All - Mod Menu & Cheat Engine Table (.CT)
 
@@ -30,7 +30,7 @@ VirusTotal: [0/66](https://www.virustotal.com/gui/file/5529f5a23d3295cdcd1c7e402
 
 ---
 
-<a id="ru"></a>
+<a id="user-content-ru"></a>
 
 # Can 'Em All - «Пульт цеха» (мод-меню на русском + .CT + сохранение)
 
@@ -43,7 +43,7 @@ VirusTotal: [0/66](https://www.virustotal.com/gui/file/5529f5a23d3295cdcd1c7e402
 ## Скачать
 
 - **Таблица Cheat Engine (`CanEmAll-CheatTable-RU-v1.0.zip`) и стартовое сохранение (`CanEmAll-Save-RU-v1.0.zip`)** - открыты сразу в [GitHub Releases v1.0.0](https://github.com/neoru-droid/can-em-all-mod-ru/releases/tag/v1.0.0).
-- **Полное внутриигровое мод-меню «Пульт цеха» (`CanEmAll-Trainer-RU-v1.0.zip`, Windows + Steam Deck / Linux)** - доступно в 7-дневном раннем доступе на [Boosty](https://boosty.to/cd_tixo/posts/2f0a9c54-63be-4659-a436-6e60c140fcfc) (подписка `120 ₽` в первый месяц открывает все новинки сразу, дешевле разовой покупки поста за `150 ₽`) и автоматически откроется в этом релизе **5 декабря 2026**.
+- **Полное внутриигровое мод-меню «Пульт цеха» (`CanEmAll-Trainer-RU-v1.0.zip`, Windows + Steam Deck / Linux)** - открыто в [GitHub Releases](https://github.com/neoru-droid/can-em-all-mod-ru/releases) и на [Boosty](https://boosty.to/cd_tixo/posts/2f0a9c54-63be-4659-a436-6e60c140fcfc).
 
 ## Что внутри
 
@@ -70,6 +70,6 @@ VirusTotal: [0/66](https://www.virustotal.com/gui/file/5529f5a23d3295cdcd1c7e402
 ## Ссылки
 
 - Страница игры в каталоге: https://neoru-droid.github.io/games/can-em-all/
-- Полный выпуск на Boosty (ранний доступ 7 дней и заказ своей игры `350 / 750 ₽`): https://boosty.to/cd_tixo/posts/2f0a9c54-63be-4659-a436-6e60c140fcfc
+- Зеркало и обновления на Boosty: https://boosty.to/cd_tixo/posts/2f0a9c54-63be-4659-a436-6e60c140fcfc
 - Все переводы и моды с поиском: https://neoru-droid.github.io/
 - Telegram (анонсы и фиксы под патчи): https://t.me/neoru_droid
