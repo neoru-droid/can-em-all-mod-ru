@@ -1,11 +1,11 @@
 <!-- NEORU_EN_START -->
-[Русский ↓](#user-content-ru) · [Game Showcase](https://neoru-droid.github.io/games/can-em-all/)
+[Русский ↓](#user-content-ru) · [Game Showcase](https://neoru-droid.com/games/can-em-all/)
 
 # Can 'Em All - Mod Menu & Cheat Engine Table (.CT)
 
 Workshop Console mod menu (auto-feed grinders, x999 slot jackpot, shiny x3 cans, all 10 weapons, 3 presets), 5-entry .CT table, and starter save.
 
-**[Video demo, screenshots & download on the Showcase](https://neoru-droid.github.io/games/can-em-all/)**
+**[Video demo, screenshots & download on the Showcase](https://neoru-droid.com/games/can-em-all/)**
 
 Mirror: [GitHub Releases](https://github.com/neoru-droid/can-em-all-mod-ru/releases/latest) · Optional support & patch alerts: [Boosty](https://boosty.to/cd_tixo/posts/2f0a9c54-63be-4659-a436-6e60c140fcfc)
 
@@ -26,9 +26,9 @@ VirusTotal: [0/66](https://www.virustotal.com/gui/file/5529f5a23d3295cdcd1c7e402
 
 ## Links
 
-- [Showcase (demo & screenshots)](https://neoru-droid.github.io/games/can-em-all/)
+- [Showcase (demo & screenshots)](https://neoru-droid.com/games/can-em-all/)
 - [Boosty (voluntary support & mirror)](https://boosty.to/cd_tixo/posts/2f0a9c54-63be-4659-a436-6e60c140fcfc)
-- [All games catalog](https://neoru-droid.github.io/en/)
+- [All games catalog](https://neoru-droid.com/en/)
 <!-- NEORU_EN_END -->
 
 ---
@@ -39,7 +39,7 @@ VirusTotal: [0/66](https://www.virustotal.com/gui/file/5529f5a23d3295cdcd1c7e402
 
 Набор для одиночной игры **Can 'Em All** (проверено на сборке `2026-10-31`):
 
-**[Видео-демо, скриншоты и файлы на витрине](https://neoru-droid.github.io/games/can-em-all/)**
+**[Видео-демо, скриншоты и файлы на витрине](https://neoru-droid.com/games/can-em-all/)**
 
 Зеркало: [GitHub Releases](https://github.com/neoru-droid/can-em-all-mod-ru/releases/latest) · Обновления и поддержка: [Boosty](https://boosty.to/cd_tixo/posts/2f0a9c54-63be-4659-a436-6e60c140fcfc) · [Telegram @neoru_droid](https://t.me/neoru_droid)
 
@@ -47,7 +47,7 @@ VirusTotal: [0/66](https://www.virustotal.com/gui/file/5529f5a23d3295cdcd1c7e402
 
 ## Скачать
 
-- **[Видео-демо, инструкция и файлы на витрине](https://neoru-droid.github.io/games/can-em-all/)**
+- **[Видео-демо, инструкция и файлы на витрине](https://neoru-droid.com/games/can-em-all/)**
 - Зеркало архивов: [GitHub Releases](https://github.com/neoru-droid/can-em-all-mod-ru/releases/latest)
 - Обновления и поддержка: [Boosty](https://boosty.to/cd_tixo/posts/2f0a9c54-63be-4659-a436-6e60c140fcfc) · [Telegram @neoru_droid](https://t.me/neoru_droid)
 
@@ -75,7 +75,7 @@ VirusTotal: [0/66](https://www.virustotal.com/gui/file/5529f5a23d3295cdcd1c7e402
 
 ## Ссылки
 
-- Страница игры в каталоге: https://neoru-droid.github.io/games/can-em-all/
+- Страница игры в каталоге: https://neoru-droid.com/games/can-em-all/
 - Зеркало и обновления на Boosty: https://boosty.to/cd_tixo/posts/2f0a9c54-63be-4659-a436-6e60c140fcfc
-- Все переводы и моды с поиском: https://neoru-droid.github.io/
+- Все переводы и моды с поиском: https://neoru-droid.com/
 - Telegram (анонсы и фиксы под патчи): https://t.me/neoru_droid
